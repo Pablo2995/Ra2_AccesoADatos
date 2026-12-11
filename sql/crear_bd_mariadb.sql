@@ -1,0 +1,7 @@
+CREATE DATABASE IF NOT EXISTS gimnasio
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
+
+CREATE USER IF NOT EXISTS 'gimnasio_app'@'%' IDENTIFIED BY '1234';
+GRANT ALL PRIVILEGES ON gimnasio.* TO 'gimnasio_app'@'%';
+FLUSH PRIVILEGES;
